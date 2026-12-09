@@ -1,0 +1,3 @@
+# Large runtime bundles are distributed via GitHub Releases, not git.
+*.tar.gz
+*.tgz
